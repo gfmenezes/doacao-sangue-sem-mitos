@@ -1,6 +1,6 @@
 # Doação de Sangue sem Mitos
 
-Site estático educativo criado para a Atividade Extensionista II de Gabrielle Fernanda de Menezes, do curso de Análise e Desenvolvimento de Sistemas da UNINTER.
+Site estático educativo criado para a Atividade Extensionista II do curso de Análise e Desenvolvimento de Sistemas da UNINTER.
 
 O objetivo é esclarecer dúvidas frequentes de familiares, amigos e colegas adultos que podem doar sangue pela primeira vez, usando linguagem simples e informações baseadas em fontes oficiais.
 
