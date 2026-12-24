@@ -54,30 +54,14 @@ http://localhost:8000
 
 Para encerrar o servidor, pressione `Ctrl + C` no terminal.
 
-## Como trocar o link do formulário de feedback
+## Formulário de feedback
 
-O formulário ainda **não** está configurado nesta primeira versão local. Por isso, o botão de feedback aparece desativado e o site informa que o formulário ainda será adicionado.
+O botão da seção **Feedback da comunidade** abre o formulário público:
+https://docs.google.com/forms/d/e/1FAIpQLSeJm69SWFJDK1-YvJNKRH9dMNLtrAxY1MjttU2C35tUKFaR3Q/viewform
 
-Quando o formulário real estiver pronto:
+Ele não exige login ou cadastro e não coleta e-mail automaticamente. As perguntas tratam da experiência com o site, do aprendizado e da intenção de procurar um hemocentro ou compartilhar o guia. **Não colete dados de saúde.**
 
-1. Abra o arquivo `script.js`.
-2. Localize esta linha no início do arquivo:
-
-   ```js
-   const FEEDBACK_FORM_URL = "";
-   ```
-
-3. Cole a URL pública do formulário entre as aspas. Exemplo fictício:
-
-   ```js
-   const FEEDBACK_FORM_URL = "URL_PUBLICA_DO_FORMULARIO";
-   ```
-
-4. Salve o arquivo e teste o botão na seção **Feedback da comunidade**.
-
-Ao preencher a URL, o JavaScript ativa o botão automaticamente, faz o formulário abrir em uma nova aba e atualiza o texto de orientação.
-
-O formulário deve perguntar somente sobre a experiência com o site, como clareza, navegação, aprendizado e intenção de procurar um hemocentro ou compartilhar o guia. **Não colete dados de saúde.**
+Para trocar o link no futuro, atualize `FEEDBACK_FORM_URL` no início de `script.js`.
 
 ## Acessibilidade
 
@@ -104,21 +88,11 @@ O site foi construído com:
 
 Endereços, horários e agendamento podem mudar, especialmente em feriados. O site orienta confirmar essas informações no canal oficial antes da visita.
 
-## Como publicar depois no GitHub Pages
+## Publicação
 
-Esta versão ainda é local e não foi publicada. Quando houver autorização para publicar:
-
-1. Crie um repositório público no GitHub, por exemplo `doacao-de-sangue-sem-mitos`.
-2. Envie os arquivos `index.html`, `styles.css`, `script.js` e `README.md` para a raiz do repositório.
-3. No GitHub, abra **Settings** do repositório.
-4. No menu lateral, abra **Pages**.
-5. Em **Build and deployment**, escolha **Deploy from a branch**.
-6. Selecione a branch principal, normalmente `main`, e a pasta `/ (root)`.
-7. Clique em **Save** e aguarde o GitHub informar a URL pública.
-8. Abra a URL publicada, teste a navegação no celular e no computador, confira o quiz e clique no botão de feedback.
-9. Guarde o link do site e o link do repositório para o relatório e para o vídeo da atividade.
-
-Antes de divulgar, confirme se `FEEDBACK_FORM_URL` já foi preenchido com o formulário real. Sem isso, o botão continuará desativado de propósito.
+- Site: https://gfmenezes.github.io/doacao-sangue-sem-mitos/
+- Repositório: https://github.com/gfmenezes/doacao-sangue-sem-mitos
+- GitHub Pages: branch `main`, pasta `/ (root)`.
 
 ## Como apresentar o projeto no vídeo
 

@@ -9,7 +9,7 @@
   Enquanto estiver vazio, o botão de feedback fica desativado e o site informa
   claramente que o formulário ainda será adicionado.
 */
-const FEEDBACK_FORM_URL = "";
+const FEEDBACK_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeJm69SWFJDK1-YvJNKRH9dMNLtrAxY1MjttU2C35tUKFaR3Q/viewform";
 
 function configureFeedbackLink() {
   const link = document.querySelector("[data-feedback-link]");
