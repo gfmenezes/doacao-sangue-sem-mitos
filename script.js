@@ -1,14 +1,6 @@
 "use strict";
 
-/*
-  CONFIGURAÇÃO DO FORMULÁRIO DE FEEDBACK
-  -------------------------------------
-  Quando o formulário real estiver pronto, cole a URL pública entre as aspas abaixo.
-  Exemplo: const FEEDBACK_FORM_URL = "URL_PUBLICA_DO_FORMULARIO";
-
-  Enquanto estiver vazio, o botão de feedback fica desativado e o site informa
-  claramente que o formulário ainda será adicionado.
-*/
+// Link público do formulário de avaliação do guia.
 const FEEDBACK_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeJm69SWFJDK1-YvJNKRH9dMNLtrAxY1MjttU2C35tUKFaR3Q/viewform";
 
 function configureFeedbackLink() {
@@ -38,7 +30,7 @@ function configureFeedbackLink() {
   link.removeAttribute("aria-disabled");
 
   if (status) {
-    status.textContent = "O formulário abrirá em uma nova aba. Não informe dados de saúde.";
+    status.textContent = "O formulário leva cerca de 2 minutos, abre em uma nova aba e não pede login.";
   }
 }
 
@@ -145,6 +137,7 @@ function configureQuiz() {
 function configureChecklist() {
   const items = Array.from(document.querySelectorAll(".checklist-item"));
   const progress = document.getElementById("checklist-progress");
+  const resetButton = document.getElementById("checklist-reset");
 
   if (!items.length || !progress) {
     return;
@@ -158,6 +151,15 @@ function configureChecklist() {
   items.forEach((item) => {
     item.addEventListener("change", updateChecklistProgress);
   });
+
+  if (resetButton) {
+    resetButton.addEventListener("click", () => {
+      items.forEach((item) => {
+        item.checked = false;
+      });
+      updateChecklistProgress();
+    });
+  }
 
   updateChecklistProgress();
 }
